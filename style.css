@@ -1,0 +1,80 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  font-family: Arial, sans-serif;
+  background: #000;
+  position: relative;
+}
+
+/* Main Menu */
+#main-menu {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 400px;
+  height: 600px;
+  max-width: 100vw;
+  max-height: 100vh;
+  background: url('images/background_game.jpg') no-repeat center center;
+  background-size: cover;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 0 20px rgba(0,0,0,0.5);
+  border: 2px solid #333;
+}
+
+#game-logo {
+  width: 100px;
+  height: auto;
+  margin-bottom: 20px;
+}
+
+#main-menu h1 {
+  color: white;
+  font-size: 36px;
+  margin-bottom: 40px;
+}
+
+.menu-buttons {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  align-items: center;
+}
+
+.menu-btn {
+  width: 200px;
+  cursor: pointer;
+  transition: transform 0.2s;
+}
+
+.menu-btn:hover {
+  transform: scale(1.05);
+}
+
+/* Canvas */
+#game-canvas {
+  position: absolute; /* important for center alignment */
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%) scale(1); /* scale adjusted by JS */
+  width: 400px;
+  height: 600px;
+  max-width: 100vw;
+  max-height: 100vh;
+  display: none;
+  box-shadow: 0 0 20px rgba(0,0,0,0.5);
+  border: 2px solid #333;
+}
